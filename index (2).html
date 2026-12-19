@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAFO | موقعیت‌های شغلی و پروژه‌های برنامه‌نویسی</title>
+<meta name="description" content="آگهی‌های استخدام و پروژه‌های برنامه‌نویسی، با جستجو و فیلتر. کانال تلگرام BAFO.">
+<meta property="og:title" content="BAFO | موقعیت‌های شغلی و پروژه‌های برنامه‌نویسی">
+<meta property="og:description" content="جدیدترین آگهی‌های برنامه‌نویسی را ببین، فیلتر کن و مستقیم اقدام کن.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e1116">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f5a524'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='700' text-anchor='middle' fill='%230e1116'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e1116; --bg2:#151a22; --card:#181e27; --line:#262d39;
+  --text:#e8ecf2; --muted:#9aa5b5; --accent:#f5a524; --accent-ink:#1a1204;
+  --green:#3ddc84; --red:#ff6b6b; --radius:18px;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#f7f5f0; --bg2:#efece4; --card:#ffffff; --line:#e2ddd0; --text:#171a20; --muted:#5d6675; --accent:#e08a00; --accent-ink:#fff; --green:#14924a; --red:#d13a3a}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Vazirmatn",system-ui,sans-serif; background:var(--bg); color:var(--text);
+  line-height:1.9; -webkit-font-smoothing:antialiased; overflow-x:hidden;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:48px 48px; background-position:center top;
+}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 50% 0%,transparent 0%,var(--bg) 70%);pointer-events:none;z-index:0}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+.mono{font-family:"JetBrains Mono",monospace;direction:ltr;unicode-bidi:isolate}
+
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem}
+.logo i{width:36px;height:36px;border-radius:10px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:700 1.1rem "JetBrains Mono",monospace;font-style:normal}
+.nav-links{display:flex;gap:22px;align-items:center;font-size:.95rem;color:var(--muted)}
+.nav-links a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 24px;border-radius:999px;font-weight:700;transition:transform .18s,box-shadow .18s,border-color .18s;cursor:pointer;border:0;font-family:inherit;font-size:.98rem;color:inherit;background:none}
+.btn-primary{background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 30px -10px var(--accent)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--muted)}
+.btn-sm{padding:8px 16px;font-size:.88rem}
+@media(max-width:640px){.nav-links a:not(.btn){display:none}}
+
+.hero{padding:48px 0 40px;max-width:46em}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:.85rem;background:var(--bg2)}
+.tag b{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(61,220,132,.18)}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.4;font-weight:800;margin:18px 0 14px}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{color:var(--muted);font-size:1.08rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+
+section{padding:48px 0}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.9rem}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem);font-weight:800;margin:6px 0 12px;line-height:1.5}
+.sub{color:var(--muted);max-width:38em}
+
+/* toolbar */
+.toolbar{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;display:grid;gap:12px}
+.row{display:grid;grid-template-columns:2fr repeat(3,1fr) 1fr;gap:10px}
+@media(max-width:860px){.row{grid-template-columns:1fr 1fr}.row .search{grid-column:1/-1}}
+input[type=search],select{width:100%;font-family:inherit;font-size:.95rem;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--text);outline:none}
+input[type=search]:focus,select:focus{border-color:var(--accent)}
+.checks{display:flex;flex-wrap:wrap;gap:18px;color:var(--muted);font-size:.9rem}
+.checks label{display:inline-flex;align-items:center;gap:8px;cursor:pointer}
+.checks input{accent-color:var(--accent);width:16px;height:16px}
+.skillbar{display:flex;flex-wrap:wrap;gap:8px}
+.skill{font:inherit;font-size:.82rem;padding:3px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--muted);cursor:pointer;direction:ltr}
+.skill:hover{border-color:var(--muted)}
+.skill[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:700}
+.meta-line{display:flex;justify-content:space-between;align-items:center;margin:18px 4px 10px;color:var(--muted);font-size:.9rem}
+.linkbtn{background:none;border:0;color:var(--accent);font:inherit;cursor:pointer}
+
+/* job list */
+.jobs{display:grid;gap:12px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:grid;gap:12px;transition:border-color .2s,transform .2s;cursor:pointer}
+.job:hover,.job:focus-visible{border-color:var(--accent);transform:translateY(-2px);outline:none}
+.job.expired{opacity:.6}
+.job-head{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.job h3{font-size:1.1rem;line-height:1.6}
+.company{color:var(--muted);font-size:.92rem}
+.salary{font-weight:700;white-space:nowrap;color:var(--accent);font-size:.95rem}
+.salary.neg{color:var(--muted);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.78rem;padding:2px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);color:var(--muted)}
+.chip.mono{direction:ltr}
+.chip.hot{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
+.chip.new{color:var(--green);border-color:color-mix(in srgb,var(--green) 45%,transparent)}
+.chip.exp{color:var(--red);border-color:color-mix(in srgb,var(--red) 45%,transparent)}
+.job-foot{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.84rem}
+.empty{text-align:center;padding:48px 16px;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+@media(max-width:560px){.job-head{flex-direction:column;gap:4px}}
+
+/* dialog */
+dialog{margin:auto;border:1px solid var(--line);border-radius:24px;background:var(--card);color:var(--text);width:min(720px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;overflow:hidden}
+dialog::backdrop{background:rgba(5,8,12,.65);backdrop-filter:blur(3px)}
+.dlg{display:flex;flex-direction:column;max-height:calc(100dvh - 24px)}
+.dlg-top{display:flex;justify-content:space-between;gap:12px;padding:22px 24px 14px;border-bottom:1px solid var(--line)}
+.dlg-top h3{font-size:1.3rem;line-height:1.6}
+.x{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--text);font-size:1.1rem;cursor:pointer}
+.dlg-body{padding:18px 24px 8px;overflow:auto}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:18px}
+.fact{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.fact small{display:block;color:var(--muted);font-size:.74rem}
+.fact span{font-weight:600;font-size:.93rem}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+.dlg h4{font-size:.98rem;margin:16px 0 6px;color:var(--accent)}
+.dlg p{color:var(--text);opacity:.92}
+.dlg li{position:relative;padding-inline-start:18px;margin:2px 0;opacity:.92}
+.dlg li::before{content:"";position:absolute;inset-inline-start:2px;top:.85em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.dlg-foot{display:flex;flex-wrap:wrap;gap:8px;padding:14px 24px 20px;border-top:1px solid var(--line);background:var(--card)}
+
+.faq{display:grid;gap:10px;margin-top:26px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--muted);margin-top:8px}
+
+.banner{margin:20px 0 40px;border-radius:28px;padding:44px 24px;text-align:center;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 22%,var(--card)),var(--card));border:1px solid var(--line)}
+.banner .sub{margin:0 auto 22px}
+.banner .cta{justify-content:center;margin-top:0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer a:hover{color:var(--text)}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--text);color:var(--bg);padding:8px 18px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+.toast.show{opacity:1;transform:translateX(-50%)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="logo" href="#"><i>B</i> BAFO</a>
+    <div class="nav-links">
+      <a href="#jobs">آگهی‌ها</a>
+      <a href="#faq">سوالات متداول</a>
+      <a class="btn btn-primary btn-sm" href="https://t.me/BAFO_channel" target="_blank" rel="noopener">عضویت در کانال</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <span class="tag"><b></b> <span id="stat">در حال بارگذاری...</span></span>
+    <h1>موقعیت شغلی و پروژه‌ی <em>برنامه‌نویسی</em> رو یک‌جا پیدا کن</h1>
+    <p class="lead">آگهی‌ها رو جستجو و فیلتر کن، جزئیات رو ببین و مستقیم با کارفرما تماس بگیر. جدیدترین‌ها رو هم توی کانال تلگرام BAFO دنبال کن.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#jobs">دیدن آگهی‌ها</a>
+      <a class="btn btn-ghost" href="https://t.me/BAFO_channel" target="_blank" rel="noopener">کانال تلگرام</a>
+    </div>
+  </header>
+
+  <section id="jobs">
+    <span class="eyebrow">آگهی‌ها</span>
+    <h2>جدیدترین فرصت‌ها</h2>
+
+    <div class="toolbar">
+      <div class="row">
+        <input class="search" id="q" type="search" placeholder="جستجو: عنوان، شرکت یا مهارت..." aria-label="جستجو">
+        <select id="fType" aria-label="نوع همکاری"></select>
+        <select id="fLevel" aria-label="سطح"></select>
+        <select id="fMode" aria-label="نحوه‌ی کار"></select>
+        <select id="fSort" aria-label="مرتب‌سازی">
+          <option value="new">جدیدترین</option>
+          <option value="salary">بیشترین حقوق</option>
+        </select>
+      </div>
+      <div class="skillbar" id="skills" aria-label="فیلتر مهارت"></div>
+      <div class="checks">
+        <label><input type="checkbox" id="fSalary"> فقط آگهی‌های دارای حقوق</label>
+        <label><input type="checkbox" id="fExpired"> نمایش آگهی‌های منقضی</label>
+      </div>
+    </div>
+
+    <div class="meta-line">
+      <span id="count"></span>
+      <button class="linkbtn" id="reset" type="button">پاک کردن فیلترها</button>
+    </div>
+    <div class="jobs" id="list" aria-live="polite"></div>
+  </section>
+
+  <section id="faq">
+    <span class="eyebrow">سوالات متداول</span>
+    <h2>چیزهایی که معمولاً می‌پرسن</h2>
+    <div class="faq">
+      <details><summary>چطور آگهی خودم رو ثبت کنم؟</summary><p>از طریق کانال تلگرام BAFO پیام بده و اطلاعات آگهی (عنوان، شرکت، حقوق، مهارت‌ها و راه تماس) رو بفرست تا منتشر بشه.</p></details>
+      <details><summary>استفاده از سایت پولیه؟</summary><p>نه، دیدن آگهی‌ها و عضویت در کانال برای همه رایگانه.</p></details>
+      <details><summary>آگهی‌های منقضی چی می‌شن؟</summary><p>آگهی‌هایی که مهلتشون تموم شده با برچسب «منقضی» علامت می‌خورن و به‌صورت پیش‌فرض نمایش داده نمی‌شن.</p></details>
+      <details><summary>برای اقدام باید چیکار کنم؟</summary><p>داخل هر آگهی راه‌های تماس کارفرما (تلگرام، ایمیل، تلفن یا لینک) وجود داره. مستقیم با خودشون در ارتباط باش.</p></details>
+    </div>
+  </section>
+
+  <div class="banner">
+    <h2>هیچ آگهی‌ای رو از دست نده</h2>
+    <p class="sub">آگهی‌های تازه اول از همه توی کانال تلگرام BAFO منتشر می‌شن.</p>
+    <div class="cta"><a class="btn btn-primary" href="https://t.me/BAFO_channel" target="_blank" rel="noopener">عضویت در کانال</a></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y"></span> BAFO</span>
+    <span>
+      <a href="https://t.me/BAFO_channel" target="_blank" rel="noopener">تلگرام</a> ·
+      <a href="https://github.com/MahanRajabi80/Bafo" target="_blank" rel="noopener">گیت‌هاب</a>
+    </span>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dTitle"><div class="dlg" id="dlgBox"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  var $ = function(s){return document.querySelector(s)};
+  var esc = function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+  var fa = function(n){return Number(n).toLocaleString('fa-IR')};
+  var safeUrl = function(u){return /^(https?:\/\/|mailto:|tel:)/i.test(u)?u:'#'};
+
+  var TYPES = {'full-time':'تمام‌وقت','part-time':'پاره‌وقت','project':'پروژه‌ای','freelance':'فریلنس','internship':'کارآموزی'};
+  var LEVELS = {'intern':'کارآموز','junior':'جونیور','mid':'میدلول','senior':'سنیور','lead':'لید'};
+  var MODES = {'remote':'دورکار','hybrid':'ترکیبی','onsite':'حضوری'};
+
+  var jobs = [], selSkills = new Set();
+  var DAY = 864e5;
+  var today = new Date(); today.setHours(0,0,0,0);
+
+  function toDate(s){ if(!s) return null; var d=new Date(s+'T00:00:00'); return isNaN(d)?null:d; }
+  function isExpired(j){ var d=toDate(j.deadline); return !!d && d<today; }
+  function ageDays(j){ var d=toDate(j.posted); return d?Math.floor((today-d)/DAY):null; }
+  function ageText(j){
+    var a=ageDays(j); if(a===null) return '';
+    if(a<=0) return 'امروز';
+    if(a===1) return 'دیروز';
+    if(a<30) return fa(a)+' روز پیش';
+    var m=Math.floor(a/30); return fa(m)+' ماه پیش';
+  }
+  function dateFa(s){ var d=toDate(s); return d?d.toLocaleDateString('fa-IR'):''; }
+  function salaryText(j){
+    var s=j.salary; if(!s||(!s.min&&!s.max)) return null;
+    var unit=s.unit||'';
+    if(s.min&&s.max&&s.min!==s.max) return fa(s.min)+' تا '+fa(s.max)+' '+unit;
+    return fa(s.max||s.min)+' '+unit;
+  }
+  function salaryNum(j){ var s=j.salary; return s?(s.max||s.min||0):0; }
+
+  function fillSelect(el, label, map){
+    el.innerHTML='<option value="">'+label+'</option>'+Object.keys(map).map(function(k){return '<option value="'+k+'">'+map[k]+'</option>'}).join('');
+  }
+  fillSelect($('#fType'),'همه‌ی انواع همکاری',TYPES);
+  fillSelect($('#fLevel'),'همه‌ی سطح‌ها',LEVELS);
+  fillSelect($('#fMode'),'همه‌ی حالت‌های کار',MODES);
+  $('#y').textContent=new Date().getFullYear();
+
+  function buildSkills(){
+    var c={}; jobs.forEach(function(j){(j.skills||[]).forEach(function(s){c[s]=(c[s]||0)+1})});
+    var names=Object.keys(c).sort(function(a,b){return c[b]-c[a]||a.localeCompare(b)});
+    $('#skills').innerHTML=names.map(function(s){return '<button type="button" class="skill" aria-pressed="false" data-s="'+esc(s)+'">'+esc(s)+'</button>'}).join('');
+  }
+  $('#skills').addEventListener('click',function(e){
+    var b=e.target.closest('.skill'); if(!b) return;
+    var s=b.dataset.s;
+    if(selSkills.has(s)){selSkills.delete(s);b.setAttribute('aria-pressed','false')}
+    else{selSkills.add(s);b.setAttribute('aria-pressed','true')}
+    render();
+  });
+
+  function filtered(){
+    var q=$('#q').value.trim().toLowerCase();
+    var t=$('#fType').value,l=$('#fLevel').value,m=$('#fMode').value;
+    var onlySal=$('#fSalary').checked, showExp=$('#fExpired').checked;
+    var list=jobs.filter(function(j){
+      if(!showExp && isExpired(j)) return false;
+      if(t && j.type!==t) return false;
+      if(l && j.level!==l) return false;
+      if(m && j.work_mode!==m) return false;
+      if(onlySal && !salaryText(j)) return false;
+      if(selSkills.size){
+        var js=(j.skills||[]).map(function(s){return s.toLowerCase()});
+        var ok=true; selSkills.forEach(function(s){ if(js.indexOf(s.toLowerCase())<0) ok=false }); if(!ok) return false;
+      }
+      if(q){
+        var hay=[j.title,j.company,j.location,(j.skills||[]).join(' '),j.description].join(' ').toLowerCase();
+        if(hay.indexOf(q)<0) return false;
+      }
+      return true;
+    });
+    var sort=$('#fSort').value;
+    list.sort(function(a,b){
+      var ea=isExpired(a)?1:0, eb=isExpired(b)?1:0; if(ea!==eb) return ea-eb;
+      if(sort==='salary') return salaryNum(b)-salaryNum(a);
+      return (toDate(b.posted)||0)-(toDate(a.posted)||0);
+    });
+    return list;
+  }
+
+  function render(){
+    var list=filtered();
+    $('#count').textContent=fa(list.length)+' آگهی';
+    if(!list.length){
+      $('#list').innerHTML='<div class="empty">آگهی‌ای با این فیلترها پیدا نشد. فیلترها رو تغییر بده یا پاکشون کن.</div>';
+      return;
+    }
+    $('#list').innerHTML=list.map(function(j){
+      var sal=salaryText(j), exp=isExpired(j), a=ageDays(j);
+      var chips=[];
+      if(exp) chips.push('<span class="chip exp">منقضی</span>');
+      else if(a!==null && a<=3) chips.push('<span class="chip new">جدید</span>');
+      if(j.type) chips.push('<span class="chip hot">'+esc(TYPES[j.type]||j.type)+'</span>');
+      if(j.level) chips.push('<span class="chip">'+esc(LEVELS[j.level]||j.level)+'</span>');
+      if(j.work_mode) chips.push('<span class="chip">'+esc(MODES[j.work_mode]||j.work_mode)+'</span>');
+      if(j.location) chips.push('<span class="chip">'+esc(j.location)+'</span>');
+      var sk=(j.skills||[]).slice(0,5).map(function(s){return '<span class="chip mono">'+esc(s)+'</span>'}).join('');
+      return '<article class="job'+(exp?' expired':'')+'" tabindex="0" role="button" data-id="'+esc(j.id)+'" aria-label="'+esc(j.title)+'">'+
+        '<div class="job-head"><div><h3>'+esc(j.title)+'</h3><div class="company">'+esc(j.company||'')+'</div></div>'+
+        '<div class="salary'+(sal?'':' neg')+'">'+(sal?esc(sal):'حقوق: توافقی')+'</div></div>'+
+        '<div class="chips">'+chips.join('')+'</div>'+
+        (sk?'<div class="chips">'+sk+'</div>':'')+
+        '<div class="job-foot"><span>'+esc(ageText(j))+'</span><span>جزئیات و تماس ←</span></div></article>';
+    }).join('');
+  }
+
+  ['#q','#fType','#fLevel','#fMode','#fSort','#fSalary','#fExpired'].forEach(function(s){
+    $(s).addEventListener(s==='#q'?'input':'change',render);
+  });
+  $('#reset').addEventListener('click',function(){
+    $('#q').value='';['#fType','#fLevel','#fMode'].forEach(function(s){$(s).value=''});
+    $('#fSort').value='new';$('#fSalary').checked=false;$('#fExpired').checked=false;
+    selSkills.clear();document.querySelectorAll('.skill').forEach(function(b){b.setAttribute('aria-pressed','false')});
+    render();
+  });
+
+  /* contact buttons */
+  function contactButtons(c){
+    c=c||{}; var out=[];
+    if(c.telegram){ var h=String(c.telegram).replace(/^@/,'').replace(/^https?:\/\/t\.me\//,''); out.push('<a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://t.me/'+encodeURIComponent(h)+'">تلگرام</a>'); }
+    if(c.email) out.push('<a class="btn btn-ghost btn-sm" href="'+esc(safeUrl('mailto:'+c.email))+'">ایمیل</a>');
+    if(c.phone) out.push('<a class="btn btn-ghost btn-sm" href="'+esc(safeUrl('tel:'+String(c.phone).replace(/\s/g,'')))+'">تماس تلفنی</a>');
+    if(c.link) out.push('<a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="'+esc(safeUrl(c.link))+'">لینک آگهی</a>');
+    return out.join('');
+  }
+  function fact(k,v){ return v?'<div class="fact"><small>'+k+'</small><span>'+v+'</span></div>':''; }
+  function list(items){ return items&&items.length?'<ul>'+items.map(function(i){return '<li>'+esc(i)+'</li>'}).join('')+'</ul>':''; }
+
+  var dlg=$('#dlg'), baseTitle=document.title;
+  function openJob(id){
+    var j=jobs.filter(function(x){return x.id===id})[0]; if(!j) return false;
+    var sal=salaryText(j), exp=isExpired(j);
+    var company=j.company?(j.company_url?'<a href="'+esc(safeUrl(j.company_url))+'" target="_blank" rel="noopener" style="text-decoration:underline">'+esc(j.company)+'</a>':esc(j.company)):'';
+    $('#dlgBox').innerHTML=
+      '<div class="dlg-top"><div><h3 id="dTitle">'+esc(j.title)+'</h3>'+(exp?'<span class="chip exp">منقضی</span>':'')+'</div><button class="x" type="button" aria-label="بستن" id="dClose">✕</button></div>'+
+      '<div class="dlg-body"><div class="facts">'+
+        fact('شرکت',company)+fact('حقوق',sal?esc(sal):'توافقی')+
+        fact('نوع همکاری',esc(TYPES[j.type]||j.type||''))+fact('سطح',esc(LEVELS[j.level]||j.level||''))+
+        fact('نحوه‌ی کار',esc(MODES[j.work_mode]||j.work_mode||''))+fact('محل',esc(j.location||''))+
+        fact('تاریخ انتشار',esc(dateFa(j.posted)))+fact('مهلت ارسال رزومه',j.deadline?esc(dateFa(j.deadline)):'')+
+      '</div>'+
+      (j.description?'<h4>درباره‌ی موقعیت</h4><p>'+esc(j.description)+'</p>':'')+
+      (j.requirements&&j.requirements.length?'<h4>الزامات</h4>'+list(j.requirements):'')+
+      (j.benefits&&j.benefits.length?'<h4>مزایا</h4>'+list(j.benefits):'')+
+      (j.skills&&j.skills.length?'<h4>مهارت‌ها</h4><div class="chips">'+j.skills.map(function(s){return '<span class="chip mono">'+esc(s)+'</span>'}).join('')+'</div>':'')+
+      '</div>'+
+      '<div class="dlg-foot">'+contactButtons(j.contact)+
+        '<button class="btn btn-ghost btn-sm" type="button" id="dCopy">کپی لینک</button>'+
+        '<a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" id="dShare" href="#">اشتراک در تلگرام</a></div>';
+    var url=location.origin+location.pathname+'#job-'+encodeURIComponent(j.id);
+    $('#dShare').href='https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(j.title+(j.company?' | '+j.company:''));
+    $('#dCopy').onclick=function(){
+      (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(function(){toast('لینک کپی شد')},function(){toast('کپی نشد')});
+    };
+    $('#dClose').onclick=function(){dlg.close()};
+    document.title=j.title+' | BAFO';
+    if(!dlg.open) dlg.showModal();
+    if(location.hash!=='#job-'+encodeURIComponent(j.id)) history.pushState(null,'','#job-'+encodeURIComponent(j.id));
+    return true;
+  }
+  dlg.addEventListener('click',function(e){ if(e.target===dlg) dlg.close(); });
+  dlg.addEventListener('close',function(){
+    document.title=baseTitle;
+    if(location.hash.indexOf('#job-')===0) history.pushState(null,'',location.pathname+location.search);
+  });
+  $('#list').addEventListener('click',function(e){var a=e.target.closest('.job'); if(a) openJob(a.dataset.id)});
+  $('#list').addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){var a=e.target.closest('.job'); if(a){e.preventDefault();openJob(a.dataset.id)}} });
+  function fromHash(){
+    var h=location.hash;
+    if(h.indexOf('#job-')===0){ openJob(decodeURIComponent(h.slice(5))); }
+    else if(dlg.open){ dlg.close(); }
+  }
+  window.addEventListener('popstate',fromHash);
+
+  var tt; function toast(m){var t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('show')},1800)}
+
+  fetch('jobs.json',{cache:'no-cache'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
+    jobs=(d.jobs||[]).filter(function(j){return j&&j.id&&j.title});
+    var active=jobs.filter(function(j){return !isExpired(j)}).length;
+    $('#stat').textContent=fa(active)+' آگهی فعال';
+    buildSkills(); render(); fromHash();
+  }).catch(function(){
+    $('#stat').textContent='کانال تلگرام BAFO';
+    $('#list').innerHTML='<div class="empty">بارگذاری آگهی‌ها ممکن نشد. صفحه را دوباره باز کن و اگه فایل رو مستقیم از روی کامپیوتر باز کردی، از طریق GitHub Pages یا یک سرور محلی اجرا کن.</div>';
+  });
+})();
+</script>
+</body>
+</html>

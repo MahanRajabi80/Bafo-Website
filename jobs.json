@@ -1,0 +1,106 @@
+{
+  "updated": "2026-12-19",
+  "jobs": [
+    {
+      "id": "frontend-react-1",
+      "title": "برنامه‌نویس فرانت‌اند (React)",
+      "company": "شرکت نمونه",
+      "company_url": "https://example.com",
+      "location": "تهران",
+      "work_mode": "hybrid",
+      "type": "full-time",
+      "level": "mid",
+      "salary": { "min": 35, "max": 50, "unit": "میلیون تومان در ماه" },
+      "skills": ["React", "TypeScript", "Tailwind", "Git"],
+      "description": "به تیم محصول ما بپیوندید و روی رابط کاربری یک پلتفرم پرمخاطب کار کنید. همکاری نزدیک با تیم طراحی و بک‌اند خواهید داشت.",
+      "requirements": [
+        "حداقل ۲ سال سابقه‌ی کار با React",
+        "آشنایی با TypeScript",
+        "آشنایی با تست‌نویسی فرانت‌اند"
+      ],
+      "benefits": ["بیمه‌ی تکمیلی", "ساعت کاری منعطف", "ناهار"],
+      "contact": { "telegram": "@example_hr", "email": "hr@example.com", "phone": "", "link": "https://example.com/careers" },
+      "posted": "2026-12-17",
+      "deadline": "2027-01-20"
+    },
+    {
+      "id": "backend-node-1",
+      "title": "توسعه‌دهنده‌ی بک‌اند (Node.js)",
+      "company": "استارتاپ نمونه",
+      "company_url": "",
+      "location": "دورکار",
+      "work_mode": "remote",
+      "type": "full-time",
+      "level": "senior",
+      "salary": { "min": 60, "max": 85, "unit": "میلیون تومان در ماه" },
+      "skills": ["Node.js", "PostgreSQL", "Docker", "Redis"],
+      "description": "طراحی و توسعه‌ی APIهای مقیاس‌پذیر برای یک اپلیکیشن مالی. مسئولیت کیفیت کد و مشارکت در تصمیم‌های معماری با شماست.",
+      "requirements": [
+        "حداقل ۴ سال سابقه در توسعه‌ی بک‌اند",
+        "تجربه‌ی کار با پایگاه‌داده‌ی رابطه‌ای",
+        "آشنایی با Docker و CI/CD"
+      ],
+      "benefits": ["دورکاری کامل", "پاداش عملکرد"],
+      "contact": { "telegram": "@example_startup", "email": "jobs@example.com", "phone": "", "link": "" },
+      "posted": "2026-12-15",
+      "deadline": ""
+    },
+    {
+      "id": "flutter-project-1",
+      "title": "توسعه‌دهنده‌ی اپلیکیشن موبایل (Flutter)",
+      "company": "تیم نمونه",
+      "company_url": "",
+      "location": "دورکار",
+      "work_mode": "remote",
+      "type": "project",
+      "level": "mid",
+      "salary": { "min": 80, "max": 120, "unit": "میلیون تومان برای کل پروژه" },
+      "skills": ["Flutter", "Dart", "Firebase"],
+      "description": "پیاده‌سازی یک اپلیکیشن سفارش آنلاین با طراحی آماده. مدت پروژه حدود دو ماه است.",
+      "requirements": [
+        "نمونه‌کار منتشرشده در مارکت",
+        "تجربه‌ی اتصال به API و Firebase"
+      ],
+      "benefits": [],
+      "contact": { "telegram": "@example_pm", "email": "", "phone": "", "link": "" },
+      "posted": "2026-12-12",
+      "deadline": "2026-12-30"
+    },
+    {
+      "id": "intern-web-1",
+      "title": "کارآموز توسعه‌ی وب",
+      "company": "شرکت نمونه",
+      "company_url": "https://example.com",
+      "location": "رشت",
+      "work_mode": "onsite",
+      "type": "internship",
+      "level": "intern",
+      "salary": null,
+      "skills": ["HTML", "CSS", "JavaScript"],
+      "description": "فرصت یادگیری و کار روی پروژه‌های واقعی کنار تیم فنی. امکان استخدام بعد از دوره‌ی کارآموزی وجود دارد.",
+      "requirements": ["تسلط به مبانی HTML، CSS و JavaScript", "روحیه‌ی یادگیری"],
+      "benefits": ["آموزش حین کار", "امکان استخدام"],
+      "contact": { "telegram": "", "email": "intern@example.com", "phone": "", "link": "" },
+      "posted": "2026-12-10",
+      "deadline": ""
+    },
+    {
+      "id": "devops-1",
+      "title": "مهندس DevOps",
+      "company": "شرکت نمونه",
+      "company_url": "",
+      "location": "اصفهان",
+      "work_mode": "hybrid",
+      "type": "full-time",
+      "level": "senior",
+      "salary": { "min": 70, "max": 100, "unit": "میلیون تومان در ماه" },
+      "skills": ["Linux", "Kubernetes", "CI/CD", "Terraform"],
+      "description": "مدیریت زیرساخت، خودکارسازی استقرار و پایش سرویس‌ها.",
+      "requirements": ["۳ سال سابقه در DevOps", "تجربه‌ی کار با Kubernetes"],
+      "benefits": ["بیمه‌ی تکمیلی", "وام"],
+      "contact": { "telegram": "", "email": "", "phone": "", "link": "https://example.com/devops" },
+      "posted": "2026-11-20",
+      "deadline": "2026-12-10"
+    }
+  ]
+}
